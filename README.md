@@ -230,12 +230,18 @@ ansible-playbook -i ansible/inventory/hosts.yml ansible/site.yml \
 | Ansible 覆盖配置项 | 系统初始化 / Nginx / Docker |
 | 环境销毁时间 | 约 2 分钟 |
 
-![terraform](./images/terraform-nochanges.png)
-![ansible-playbook](./images/ansible-play-result.png)
-![阿里云ECS控制台](./images/aliyun-ecs-console.png)
-![阿里云VPC控制台](./images/aliyun-vpc.png)
-<img src="./images/terraform-nochanges.png" width="400" height="auto">
+| terraform apply 创建资源 |  Ansible 配置完成 |
+|---------|----------|
+| <img src="./images/terraform-nochanges.png" width="500" height="auto"> | <img src="./images/ansible-play-result.png" width="500" height="auto"> |
 
+|  阿里云ECS由Terraform 创建 | 阿里云VPC由Terraform 创建 |
+|-------------|----------|
+| <img src="./images/aliyun-ecs-console.png" width="500" height="auto"> | <img src="./images/aliyun-vpc.png" width="500" height="auto"> |
+ 
+| 浏览器访问Nginx欢迎页IP 是从Terraform 输出中获取 |
+|-----------------------|
+| <img src="./images/nginx-welcome-page.png" width="500" height="auto"> |
+ 
 ---
 
 ## 🔒 安全说明
