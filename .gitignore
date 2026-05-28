@@ -1,0 +1,17 @@
+# Terraform 状态文件（含资源ID等敏感信息）
+*.tfstate
+*.tfstate.backup
+*.tfstate.lock.info
+.terraform/
+.terraform.lock.hcl
+tfplan
+
+# 含真实密码/密钥的变量文件
+*.tfvars
+
+# SSH 密钥
+*.pem
+*.key
+
+# 系统文件
+.DS_Store
